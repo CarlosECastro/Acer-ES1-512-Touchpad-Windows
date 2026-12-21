@@ -4,6 +4,7 @@ title: "Touchpad ELAN0501 (I2C-HID) no detectado en Windows 11 IoT Enterprise so
 version: "1.0"
 date-released: "2026-12-20"
 type: report
+license: CC-BY-4.0
 authors:
   - family-names: "Castro"
     given-names: "Carlos E."

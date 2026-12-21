@@ -1,0 +1,95 @@
+LICENCIA / LICENSE  —  primera versión (20-dic-2026)
+Titular: Carlos E. Castro (@CarlosECastro)
+Repositorio: acer-es1-512-touchpad-windows
+
+Resumen (EN): Text and original diagrams: CC BY 4.0. Scripts: MIT. Nothing
+else is licensed here: no drivers, no trademarks, no third-party content
+(including screen content visible in the evidence photographs).
+Los textos legales completos están en la carpeta LICENSES/ y son los que rigen.
+
+======================================================================
+1. QUÉ SÍ SE LICENCIA (obra del titular)
+======================================================================
+
+1.1 Texto del informe y diagramas originales  —  CC BY 4.0
+    Archivos: README.md, paper/informe-touchpad-elan0501.pdf (salvo lo
+    excluido en 2.4), figures/fig1_pila_i2c_hid.png, figures/fig2_hipotesis.png,
+    figures/fig3_arbol_decision.png y CITATION.cff.
+    Texto legal: LICENSES/CC-BY-4.0.txt
+    (resumen: https://creativecommons.org/licenses/by/4.0/deed.es)
+
+    Atribución sugerida:
+    Castro, C. E. (2026). Touchpad ELAN0501 (I2C-HID) no detectado en
+    Windows 11 IoT Enterprise sobre Intel Bay Trail: diagnóstico y resolución.
+    https://github.com/CarlosECastro/acer-es1-512-touchpad-windows (CC BY 4.0)
+
+1.2 Scripts  —  MIT
+    Archivos: scripts/diagnostico-windows.ps1, scripts/diagnostico-linux.sh,
+    scripts/make_figures.py y scripts/build_pdf.sh.
+    Texto legal: LICENSES/MIT.txt
+
+1.3 Alcance de los derechos. Estas licencias cubren únicamente los derechos
+    de autor que el titular tenga sobre su aportación. Parte del texto, de los
+    scripts y de los diagramas se elaboró con asistencia de Claude (Anthropic),
+    bajo la dirección y revisión del titular. En la medida en que alguna
+    parte no sea susceptible de protección por derecho de autor en tu
+    jurisdicción, no hay derecho que licenciar sobre ella.
+
+======================================================================
+2. QUÉ NO SE LICENCIA (terceros y material excluido)
+======================================================================
+
+2.1 Software y controladores de terceros. Este repositorio no contiene ni
+    redistribuye controladores, instaladores, firmware/BIOS ni binarios de
+    Intel, Acer, Microsoft, Elan, Insyde, Canonical u otros. El paquete que
+    el informe identifica (IO Drivers_Intel_604.10135.1001.53001_W10x64_A.zip)
+    pertenece a Intel y se rige por el "Intel Software License Agreement
+    (Final, Single User)" incluido en ese paquete. Quien lo use acepta ese
+    contrato por su cuenta; este repositorio no concede ningún derecho sobre él.
+    El informe solo cita datos factuales de ese paquete (nombre, versión,
+    identificadores de hardware declarados en un archivo de texto .inf y
+    hashes). No se descompiló ni se desensambló ningún archivo.
+
+2.2 Marcas. Acer, Aspire, Intel, Celeron, Windows, Microsoft, Ubuntu,
+    Canonical, Linux, ELAN, Insyde y cualquier otra marca o producto citado
+    son de sus titulares y se mencionan solo para identificar equipos y
+    programas (uso nominativo). No hay afiliación, patrocinio ni respaldo.
+
+2.3 Fuentes citadas. Las páginas, especificaciones y reportes de las
+    Referencias pertenecen a sus autores; solo se enlazan o se parafrasean.
+
+2.4 Capturas y fotografías de pantallas (carpeta evidence/ y Figuras 1 a 8
+    del informe). Muestran interfaces de terceros (Windows, BIOS Insyde H2O,
+    Ubuntu). Esas imágenes NO se licencian bajo CC BY ni bajo ninguna otra
+    licencia abierta: se incluyen solo como evidencia documental, con fines
+    de cita, crítica e investigación técnica, junto al informe. Quien quiera
+    reutilizarlas debe resolver por su cuenta los derechos del contenido
+    mostrado. Los datos identificadores (números de serie y UUID) fueron
+    tapados antes de publicarlas.
+
+2.5 Fuentes tipográficas y herramientas. El PDF incrusta subconjuntos de la
+    fuente DejaVu, cuya licencia lo permite; pandoc, XeTeX y matplotlib se
+    usan como herramientas y no se redistribuyen aquí.
+
+2.6 Salidas de programas (Apéndices del informe). Se transcriben con fines
+    de documentación; su contenido de origen pertenece a quien produce
+    esos programas.
+
+======================================================================
+3. RETIRO DE CONTENIDO
+======================================================================
+
+Si eres titular de derechos sobre algún contenido incluido aquí y consideras
+que no debería estar, abre un "Issue" en este repositorio o escribe por el
+perfil de GitHub del titular. Se revisará y, de proceder, se retirará con
+prontitud.
+
+======================================================================
+4. AVISO
+======================================================================
+
+El informe documenta un procedimiento comunitario, sin soporte de Acer,
+Intel ni Microsoft, observado en un solo equipo. Se ofrece "tal cual", sin
+garantía de ningún tipo; quien lo aplique lo hace bajo su responsabilidad.
+Este archivo es una primera versión redactada con asistencia de IA y no
+constituye asesoría legal.
