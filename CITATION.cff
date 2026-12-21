@@ -3,7 +3,6 @@ message: "Si usa este informe, cítelo así."
 title: "Touchpad ELAN0501 (I2C-HID) no detectado en Windows 11 IoT Enterprise sobre Intel Bay Trail: diagnóstico y resolución (Acer Aspire ES1-512)"
 version: "1.0"
 date-released: "2026-12-20"
-type: report
 license: CC-BY-4.0
 authors:
   - family-names: "Castro"
@@ -11,3 +10,14 @@ authors:
     alias: "CarlosECastro"
 repository-code: "https://github.com/CarlosECastro/acer-es1-512-touchpad-windows"
 keywords: ["HID over I2C", "ELAN0501", "Intel Bay Trail", "Windows 11 IoT", "Acer Aspire ES1-512"]
+preferred-citation:
+  type: report
+  title: "Touchpad ELAN0501 (I2C-HID) no detectado en Windows 11 IoT Enterprise sobre Intel Bay Trail: diagnóstico y resolución (Acer Aspire ES1-512)"
+  authors:
+    - family-names: "Castro"
+      given-names: "Carlos E."
+  year: 2026
+  date-released: "2026-12-20"
+  version: "1.0"
+  url: "https://github.com/CarlosECastro/acer-es1-512-touchpad-windows"
+  license: CC-BY-4.0
